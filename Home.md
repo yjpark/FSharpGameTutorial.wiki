@@ -1,7 +1,7 @@
 ## Posts
 - [Preface](./Preface)
 
-## Planned topics
+## Planned Topics
 - Setup environment (platform)
 - Choose dependencies (platform, engine)
 - Game abstraction (engine, library)
