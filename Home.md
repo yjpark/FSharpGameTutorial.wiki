@@ -3,7 +3,7 @@
 - [Setup Environment](./Setup-Environment) (platform)
 
 ## Planned Topics
- Choose dependencies (platform, engine)
+- Choose dependencies (platform, engine)
 - Game abstraction (engine, library)
 - Atlas integration (engine, library, tool)
 - ECS (engine)
