@@ -26,7 +26,8 @@ Usually textures are loaded from images files, you can load individual images se
 
 Here is the atlas been used in the game
 
-![Tank.png](http://github.com/yjpark/FSharpGameTutorial/blob/posts/game-skeleton-and-atlas/src/Tank.Playground/Content/Tank.png?raw=true)
+![Tank.png](https://raw.githubusercontent.com/yjpark/FSharpGameTutorial/posts/game-skeleton-and-atlas/src/Tank.Playground/Content/Tank.png)
+
 
 ### Notes about Asset Pipeline
 Some sort of metadata about the individual images are needed to split them later, the format is different to the tool and library.
