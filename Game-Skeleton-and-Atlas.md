@@ -26,7 +26,7 @@ Usually textures are loaded from images files, you can load individual images se
 
 Here is the atlas been used in the game
 
-{{< figure src="http://github.com/yjpark/FSharpGameTutorial/blob/posts/game-skeleton-and-atlas/src/Tank.Playground/Content/Tank.png?raw=true" title="Tank.png" width="80%" >}}
+![Tank.png](http://github.com/yjpark/FSharpGameTutorial/blob/posts/game-skeleton-and-atlas/src/Tank.Playground/Content/Tank.png?raw=true)
 
 ### Notes about Asset Pipeline
 Some sort of metadata about the individual images are needed to split them later, the format is different to the tool and library.
@@ -106,7 +106,7 @@ This is an application project, run `fake -t tank.playground.run` at project roo
 It's not possible to mix csharp codes in fsharp project, so I create a very simple csharp project to hold the generated csharp codes and the texture packer library
 
 #### `build.fsx`
-{{< highlight fsharp "linenos=inline" >}}
+```fsharp
 ...
 let allProjects =
     !! "src/Tank.Core/*.fsproj"
@@ -116,7 +116,7 @@ let allProjects =
 DotNet.create NuGet.debug allProjects
 
 Target.runOrDefault DotNet.Build
-{{< /highlight >}}
+```
 
 I'm using a simple package for writing the fake config, run `fake --list` to list all targets, and can run `fake -t TARGET` to run certain target.
 
@@ -134,7 +134,7 @@ Check MonoGame documentation for some
 ### `Tank.Core/Game.fs`
 All logic are implemented here, most of them will be generalize to be reused in other games.
 
-{{< highlight fsharp >}}
+```fsharp
 [<AutoOpen>]
 module Tank.Core.Game
 
@@ -206,10 +206,10 @@ type Game () =
         this.Graphics.SpriteRender.Draw (testSprite.Value, Vector2(100.0f, 100.0f))
         this.Graphics.SpriteBatch.End ()
         base.Draw (gameTime)
-{{< /highlight >}}
+```
 
 ### `Tank.Playground/Program.fs`
-{{< highlight fsharp >}}
+```fsharp
 module Tank.Playground.Program
 
 open System
@@ -220,12 +220,9 @@ open Tank.Core
 let main argv =
     use game = Game.CreateAndRun ()
     0 // return an integer exit code
-{{< /highlight >}}
+```
 
 ## Summary
 As you can see, it's very simple so far, after all, there is no much functionality yet, though I think it's a solid start, all codes are organized cleanly, and we have an atlas loaded.
 
 In next post, I'll start working on the game engine side, put reusable logic into it, after that, will add some basic GUI elements.
-
-----
-Code: https://github.com/yjpark/FSharpGameTutorial/tree/posts/game-skeleton-and-atlas
