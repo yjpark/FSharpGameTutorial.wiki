@@ -227,3 +227,7 @@ let main argv =
 As you can see, it's very simple so far, after all, there is no much functionality yet, though I think it's a solid start, all codes are organized cleanly, and we have an atlas loaded.
 
 In next post, I'll start working on the game engine side, put reusable logic into it, after that, will add some basic GUI elements.
+
+----
+Code: https://github.com/yjpark/FSharpGameTutorial/tree/posts/game-skeleton-and-atlas
+

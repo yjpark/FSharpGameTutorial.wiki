@@ -2,6 +2,7 @@
 - [Preface](./Preface)
 - [Setup Environment](./Setup-Environment) (platform)
 - [Game Skeleton and Atlas](./Game-Skeleton-and-Atlas) (logic, tool)
+- [Game Abstraction](./Game-Abstraction) (engine)
 
 ## Planned Topics
 - ECS (engine)
